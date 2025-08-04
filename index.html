@@ -4,11 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main>
         <section class="media-container">
-            <img class="hero-img" src="">
+            <img class="hero-img" src="./imgs/coleccion-cesped-artificial-reciclable.webp">
         </section>
         <section class="form-container">
             <h1>Regístrate</h1>
@@ -16,15 +17,39 @@
                 <div class="form-inputs">
                     <div class="input-group">
                         <div class="error hide">Este campo no puede estar vacío</div>
-                        <label for="name">icon</label>
-                        <input id="name" type="text" name="name" placeholder="Nombre Completo" required class="valid">
+                        <label for="name">
+                            <img id="vector" src="./imgs/shape9-svgrepo-com.svg">
+                        </label>
+                        <input id="name" type="text" name="name" placeholder="Nombre Completo" required>
                     </div>
                     <div class="input-group">
                         <div class="error hide">Este campo no puede estar vacío</div>
-                        <label for="name">icon</label>
-                        <input id="email" type="email" name="email" placeholder="Correo electrónico" required class="valid">                    
-                    </div>  
+                        <label for="email">
+                            <img id="vector" src="./imgs/letter1-svgrepo-com.svg">
+                        </label>
+                        <input id="email" type="email" name="email" placeholder="Correo electrónico" required>                    
+                    </div>
+                    <div class="input-group">
+                        <div class="error hide">La contraseña no es correcta</div>
+                        <label for="password">
+                            <img id="vector" src="./imgs/shield1-svgrepo-com.svg">
+                        </label>
+                        <input id="password" type="password" name="password" placeholder="Contraseña" required>                    
+                    </div>
+                    <div class="input-group">
+                        <div class="error hide">Las contraseñas no coinciden</div>
+                        <label for="confirm">
+                            <img id="vector" src="./imgs/shield1-svgrepo-com.svg">
+                        </label>
+                        <input id="confirm" type="password" name="password" placeholder="Confirmar contraseña" required>                    
+                    </div>     
                 </div>
+                <small class="legal">
+                    "Al registrarte, estás aceptando nuestros " 
+                    <a href="#"> Términos y Condiciones</a>
+                </small>
+                <button id="CTA"> Registrarme</button>
+                <small class="login-text"> ¿Ya tienes una cuenta? <a href="#">Inicia sesión</a></small>
             </form>
         </section>
     </main>
